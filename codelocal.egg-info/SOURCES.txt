@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+codelocal/__init__.py
+codelocal/agent.py
+codelocal/config.py
+codelocal/main.py
+codelocal/tools.py
+codelocal/ui.py
+codelocal.egg-info/PKG-INFO
+codelocal.egg-info/SOURCES.txt
+codelocal.egg-info/dependency_links.txt
+codelocal.egg-info/entry_points.txt
+codelocal.egg-info/requires.txt
+codelocal.egg-info/top_level.txt

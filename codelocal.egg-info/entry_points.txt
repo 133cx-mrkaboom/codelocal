@@ -1,0 +1,3 @@
+[console_scripts]
+cl = codelocal.main:main
+codelocal = codelocal.main:main

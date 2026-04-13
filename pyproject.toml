@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codelocal"
+version = "0.1.0"
+description = "Local AI coding agent powered by Ollama"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["ai", "ollama", "coding", "agent", "cli", "llm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development",
+]
+dependencies = [
+    "ollama>=0.4.0",
+    "rich>=13.0",
+    "click>=8.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourname/codelocal"
+Issues = "https://github.com/yourname/codelocal/issues"
+
+[project.scripts]
+codelocal = "codelocal.main:main"
+cl = "codelocal.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["codelocal*"]
